@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servest Cleaning | Professional Deep Cleaning in Kochi</title>
+    <meta name="description" content="Book professional home, apartment and commercial deep-cleaning services in Kakkanad, Ernakulam and nearby Kochi areas with Servest Cleaning.">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header & Navbar -->
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-sparkles"></i>
+                Servest<span>Cleaning</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Before & After</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#areas">Service Areas</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <a href="tel:+910000000000" class="btn btn-outline"><i class="fa-solid fa-phone"></i> Call Now</a>
+                <a href="#booking" class="btn btn-primary">Book Now</a>
+            </div>
+            
+            <button class="mobile-menu-btn" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu Dropdown -->
+        <div class="mobile-menu" id="mobileMenu" style="display: none; background: white; padding: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 15px;">
+                <li><a href="#services" style="text-decoration: none; color: var(--primary); font-weight: 500;" onclick="toggleMenu()">Services</a></li>
+                <li><a href="#gallery" style="text-decoration: none; color: var(--primary); font-weight: 500;" onclick="toggleMenu()">Before & After</a></li>
+                <li><a href="#how-it-works" style="text-decoration: none; color: var(--primary); font-weight: 500;" onclick="toggleMenu()">How It Works</a></li>
+                <li><a href="#areas" style="text-decoration: none; color: var(--primary); font-weight: 500;" onclick="toggleMenu()">Service Areas</a></li>
+                <li><a href="#booking" style="text-decoration: none; color: var(--secondary); font-weight: 600;" onclick="toggleMenu()">Book Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <h1>Professional Deep Cleaning for a Healthier Space</h1>
+            <p>Reliable deep-cleaning solutions for homes, apartments, offices and commercial spaces across Kochi and nearby areas.</p>
+            
+            <div class="hero-actions">
+                <a href="#booking" class="btn btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> Book Through WhatsApp</a>
+                <a href="tel:+910000000000" class="btn btn-primary"><i class="fa-solid fa-phone"></i> Call Now</a>
+            </div>
+            
+            <div class="trust-row">
+                <div class="trust-item"><i class="fa-solid fa-circle-check" style="color: var(--accent)"></i> Professional Cleaning Team</div>
+                <div class="trust-item"><i class="fa-solid fa-circle-check" style="color: var(--accent)"></i> Modern Equipment</div>
+                <div class="trust-item"><i class="fa-solid fa-circle-check" style="color: var(--accent)"></i> Flexible Scheduling</div>
+                <div class="trust-item"><i class="fa-solid fa-circle-check" style="color: var(--accent)"></i> Service Across Kochi</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section-padding" id="services">
+        <div class="container">
+            <h2>Our Premium Services</h2>
+            <p style="text-align: center; max-width: 600px; margin: 0 auto; margin-bottom: 3rem;">Comprehensive cleaning solutions tailored for residential and commercial properties.</p>
+            
+            <div style="display: grid; grid-template-columns: 1fr; gap: 3rem; margin-bottom: 3rem;">
+                <img src="images/Screenshot 2026-06-09 105533.png" alt="Professional Sofa Cleaning Service" style="width: 100%; height: 350px; object-fit: cover; object-position: center 20%; border-radius: var(--radius); box-shadow: var(--shadow-soft);">
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-house"></i></div>
+                    <h3>Full Home Deep Cleaning</h3>
+                    <p>Detailed cleaning for apartments, villas and residential properties. We ensure every corner is thoroughly sanitized.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-kitchen-set"></i></div>
+                    <h3>Kitchen Deep Cleaning</h3>
+                    <p>Removal of grease, stains and dirt from kitchen surfaces, appliances, and difficult areas.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-bath"></i></div>
+                    <h3>Bathroom Deep Cleaning</h3>
+                    <p>Detailed cleaning of tiles, floors, fittings and commonly affected areas to ensure optimal hygiene.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-couch"></i></div>
+                    <h3>Sofa & Upholstery</h3>
+                    <p>Professional cleaning for sofas, chairs and upholstered furniture to remove dust, stains, and allergens.</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-bed"></i></div>
+                    <h3>Mattress Cleaning</h3>
+                    <p>Deep cleaning designed to remove accumulated dust, surface dirt, and allergens for a healthier sleep.</p>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-rug"></i></div>
+                    <h3>Carpet Cleaning</h3>
+                    <p>Thorough cleaning for household and commercial carpets, restoring their freshness and appearance.</p>
+                </div>
+                <!-- Service 7 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-building"></i></div>
+                    <h3>Office & Commercial</h3>
+                    <p>Professional cleaning solutions for offices, shops, workspaces and commercial properties.</p>
+                </div>
+                <!-- Service 8 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h3>Move-In / Move-Out</h3>
+                    <p>Complete cleaning before occupying or handing over a property, leaving it spotless for the next step.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before & After Section -->
+    <section class="section-padding gallery" id="gallery">
+        <div class="container">
+            <h2>Real Work. Visible Results.</h2>
+            <p style="text-align: center; margin-bottom: 3rem;">Explore real cleaning transformations completed by the Servest team.</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/Screenshot 2026-06-09 105526.png" alt="Property Transformation Before and After" loading="lazy" style="object-fit: cover; object-position: center; width: 100%; height: 100%;">
+                    <div class="gallery-label">Complete Transformation</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/Screenshot 2026-06-09 105607.png" alt="Door Cleaning Before and After" loading="lazy" style="object-fit: cover; object-position: center; width: 100%; height: 100%;">
+                    <div class="gallery-label">Wood & Door Cleaning</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/Screenshot 2026-06-09 105540.png" alt="Commercial Stairs Cleaning" loading="lazy" style="object-fit: cover; object-position: center; width: 100%; height: 100%;">
+                    <div class="gallery-label">Commercial Spaces</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/Screenshot 2026-06-09 105511.png" alt="Restroom Deep Cleaning" loading="lazy" style="object-fit: cover; object-position: center; width: 100%; height: 100%;">
+                    <div class="gallery-label">Restroom Sanitization</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section-padding" id="why-us">
+        <div class="container">
+            <h2>Why Choose Servest</h2>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: center; margin-bottom: 2rem;">
+                <img src="images/Screenshot 2026-06-09 105550.png" alt="Professional Cleaning Team" style="width: 100%; height: 400px; object-fit: cover; object-position: top; border-radius: var(--radius); box-shadow: var(--shadow-hover);">
+                <div>
+                    <h3 style="font-size: 2rem; margin-bottom: 1rem; color: var(--primary);">Dedicated & Experienced Team</h3>
+                    <p style="font-size: 1.1rem; margin-bottom: 1.5rem; color: var(--text-light);">We bring expertise, the right equipment, and a detail-oriented approach to every space we clean. Trust our professionals to handle the job with care.</p>
+                </div>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="service-icon" style="margin: 0 auto 1.5rem;"><i class="fa-solid fa-user-tie"></i></div>
+                    <h3>Trained Professionals</h3>
+                    <p>Our cleaning team is rigorously trained to handle all types of surfaces and spaces safely.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="service-icon" style="margin: 0 auto 1.5rem;"><i class="fa-solid fa-pump-soap"></i></div>
+                    <h3>Professional-Grade Equipment</h3>
+                    <p>We use modern, high-quality cleaning equipment for deep and effective results.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="service-icon" style="margin: 0 auto 1.5rem;"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    <h3>Attention to Detail</h3>
+                    <p>We ensure no spot is missed, delivering a meticulous clean every time.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="service-icon" style="margin: 0 auto 1.5rem;"><i class="fa-regular fa-calendar-check"></i></div>
+                    <h3>Convenient Scheduling</h3>
+                    <p>Book a time that works best for your schedule, with prompt arrivals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section-padding gallery" id="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            
+            <div class="steps-grid">
+                <div class="step-item">
+                    <div class="step-number">1</div>
+                    <h3>Select Your Service</h3>
+                    <p>Choose the specific cleaning service required for your residential or commercial space.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">2</div>
+                    <h3>Share Requirements</h3>
+                    <p>Send your property type, location and photographs through WhatsApp.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">3</div>
+                    <h3>Receive a Quote</h3>
+                    <p>The Servest team reviews your requirement and provides the service details and pricing.</p>
+                </div>
+                <div class="step-item">
+                    <div class="step-number">4</div>
+                    <h3>Schedule Cleaning</h3>
+                    <p>Confirm a suitable date and time for our professional team to arrive and clean.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Areas -->
+    <section class="section-padding" id="areas">
+        <div class="container" style="text-align: center;">
+            <h2>Professional Cleaning Services Near You</h2>
+            <p style="margin-bottom: 2rem;">We proudly serve homes and businesses across the following locations:</p>
+            
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; max-width: 800px; margin: 0 auto;">
+                <span style="background: var(--background); padding: 10px 20px; border-radius: 30px; font-weight: 600; color: var(--primary); box-shadow: var(--shadow-soft);">Kakkanad</span>
+                <span style="background: var(--background); padding: 10px 20px; border-radius: 30px; font-weight: 600; color: var(--primary); box-shadow: var(--shadow-soft);">Ernakulam</span>
+                <span style="background: var(--background); padding: 10px 20px; border-radius: 30px; font-weight: 600; color: var(--primary); box-shadow: var(--shadow-soft);">Aluva</span>
+                <span style="background: var(--background); padding: 10px 20px; border-radius: 30px; font-weight: 600; color: var(--primary); box-shadow: var(--shadow-soft);">Angamaly</span>
+                <span style="background: var(--background); padding: 10px 20px; border-radius: 30px; font-weight: 600; color: var(--primary); box-shadow: var(--shadow-soft);">Muvattupuzha</span>
+                <span style="background: var(--background); padding: 10px 20px; border-radius: 30px; font-weight: 600; color: var(--primary); box-shadow: var(--shadow-soft);">Kothamangalam</span>
+                <span style="background: var(--background); padding: 10px 20px; border-radius: 30px; font-weight: 600; color: var(--primary); box-shadow: var(--shadow-soft);">Nearby Kochi Areas</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section-padding reviews" id="reviews">
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            
+            <div class="features-grid">
+                <!-- Review Placeholder 1 -->
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"[Add verified Google customer review here. Replace this text with a genuine customer testimonial about their positive experience with Servest Cleaning.]"</p>
+                    <h4 style="margin-top: 1rem;">- Customer Name</h4>
+                </div>
+                
+                <!-- Review Placeholder 2 -->
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"[Add verified Google customer review here. Replace this text with a genuine customer testimonial about their positive experience with Servest Cleaning.]"</p>
+                    <h4 style="margin-top: 1rem;">- Customer Name</h4>
+                </div>
+                
+                <!-- Review Placeholder 3 -->
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p>"[Add verified Google customer review here. Replace this text with a genuine customer testimonial about their positive experience with Servest Cleaning.]"</p>
+                    <h4 style="margin-top: 1rem;">- Customer Name</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="section-padding booking-section" id="booking">
+        <div class="container">
+            <h2>Book Your Cleaning Service</h2>
+            <p style="text-align: center; margin-bottom: 3rem; color: rgba(255,255,255,0.9);">Fill out the form below to send us your requirements directly via WhatsApp.</p>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: stretch; max-width: 1000px; margin: 0 auto;">
+                <img src="images/Screenshot 2026-06-09 105518.png" alt="Clean Space CTA" style="width: 100%; height: 100%; min-height: 350px; object-fit: cover; object-position: center; border-radius: var(--radius); box-shadow: var(--shadow-hover);">
+                
+                <div class="booking-form" style="margin: 0; max-width: 100%; padding: 2.5rem;">
+                <form id="whatsappForm" onsubmit="sendToWhatsApp(event)">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">Customer Name *</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" required placeholder="+91 XXXXX XXXXX">
+                        </div>
+                        <div class="form-group">
+                            <label for="location">Location *</label>
+                            <input type="text" id="location" required placeholder="e.g., Kakkanad">
+                        </div>
+                        <div class="form-group">
+                            <label for="propertyType">Property Type *</label>
+                            <select id="propertyType" required>
+                                <option value="" disabled selected>Select Property Type</option>
+                                <option value="Apartment">Apartment</option>
+                                <option value="Villa/Independent House">Villa / Independent House</option>
+                                <option value="Office">Office</option>
+                                <option value="Commercial Space">Commercial Space</option>
+                            </select>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="service">Required Cleaning Service *</label>
+                            <select id="service" required>
+                                <option value="" disabled selected>Select a Service</option>
+                                <option value="Full Home Deep Cleaning">Full Home Deep Cleaning</option>
+                                <option value="Kitchen Deep Cleaning">Kitchen Deep Cleaning</option>
+                                <option value="Bathroom Deep Cleaning">Bathroom Deep Cleaning</option>
+                                <option value="Sofa and Upholstery Cleaning">Sofa and Upholstery Cleaning</option>
+                                <option value="Mattress Cleaning">Mattress Cleaning</option>
+                                <option value="Carpet Cleaning">Carpet Cleaning</option>
+                                <option value="Office and Commercial Cleaning">Office and Commercial Cleaning</option>
+                                <option value="Move-In / Move-Out Cleaning">Move-In / Move-Out Cleaning</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="message">Message / Additional Requirements</label>
+                            <textarea id="message" rows="4" placeholder="Any specific areas to focus on?"></textarea>
+                        </div>
+                        <div class="form-group full-width" style="margin-top: 1rem;">
+                            <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 15px;">
+                                <i class="fa-brands fa-whatsapp"></i> Send Enquiry via WhatsApp
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="color: var(--white); margin-bottom: 1rem; display: inline-flex;">
+                        <i class="fa-solid fa-sparkles"></i>
+                        Servest<span style="color: var(--secondary);">Cleaning</span>
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Professional cleaning services across Kochi and nearby areas. Dedicated to providing healthier, cleaner spaces.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Before & After</a></li>
+                        <li><a href="#areas">Service Areas</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#booking">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><i class="fa-solid fa-phone" style="width: 20px;"></i> <a href="tel:+910000000000">[Add Phone Number]</a></li>
+                        <li><i class="fa-brands fa-whatsapp" style="width: 20px;"></i> <a href="https://wa.me/910000000000">[Add WhatsApp]</a></li>
+                        <li><i class="fa-brands fa-instagram" style="width: 20px;"></i> <a href="#" target="_blank">[Add Instagram Link]</a></li>
+                        <li style="display: flex; align-items: flex-start; gap: 8px; margin-top: 10px;">
+                            <i class="fa-solid fa-location-dot" style="margin-top: 5px;"></i>
+                            <span>Suite No. 602, 2nd Floor, KC Arcade, near CSEZ, Thuthiyoor Road, Kakkanad, Kochi, Kerala.</span>
+                        </li>
+                    </ul>
+                    <a href="#" target="_blank" class="btn btn-outline" style="border-color: rgba(255,255,255,0.3); color: white; margin-top: 15px; padding: 8px 15px; font-size: 0.9rem;">
+                        <i class="fa-solid fa-map-location-dot"></i> Get Directions
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <script>document.write(new Date().getFullYear())</script> Servest Cleaning. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Actions Desktop -->
+    <div class="floating-actions">
+        <a href="https://wa.me/910000000000" class="float-btn whatsapp" title="Chat on WhatsApp" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="mobile-bottom-bar">
+        <a href="tel:+910000000000" class="call">
+            <i class="fa-solid fa-phone"></i> Call Now
+        </a>
+        <a href="https://wa.me/910000000000" class="whatsapp" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+    </div>
+
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
